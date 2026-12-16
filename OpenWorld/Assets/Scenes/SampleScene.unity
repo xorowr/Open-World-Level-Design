@@ -10161,27 +10161,27 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 971759939314004402, guid: 3ac0c1bd9ddc8c443ae08a6d0b80abbf, type: 3}
       propertyPath: m_LocalScale.x
-      value: 2.0182846
+      value: 0.9326177
       objectReference: {fileID: 0}
     - target: {fileID: 971759939314004402, guid: 3ac0c1bd9ddc8c443ae08a6d0b80abbf, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.7052296
+      value: 0.7537844
       objectReference: {fileID: 0}
     - target: {fileID: 971759939314004402, guid: 3ac0c1bd9ddc8c443ae08a6d0b80abbf, type: 3}
       propertyPath: m_LocalScale.z
-      value: 3.2504663
+      value: 3.2255125
       objectReference: {fileID: 0}
     - target: {fileID: 971759939314004402, guid: 3ac0c1bd9ddc8c443ae08a6d0b80abbf, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 255.09
+      value: 256.34
       objectReference: {fileID: 0}
     - target: {fileID: 971759939314004402, guid: 3ac0c1bd9ddc8c443ae08a6d0b80abbf, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 39.62
+      value: 40.16
       objectReference: {fileID: 0}
     - target: {fileID: 971759939314004402, guid: 3ac0c1bd9ddc8c443ae08a6d0b80abbf, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 247.9
+      value: 248.88
       objectReference: {fileID: 0}
     - target: {fileID: 971759939314004402, guid: 3ac0c1bd9ddc8c443ae08a6d0b80abbf, type: 3}
       propertyPath: m_LocalRotation.w
@@ -24819,6 +24819,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 652924443}
+  - component: {fileID: 652924444}
   m_Layer: 0
   m_Name: PirateSpawner
   m_TagString: Untagged
@@ -24841,6 +24842,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &652924444
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 652924442}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b2bbfbc98934bb4da74a7f7a50cfe26, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BanditSpawn
+  piratePrefab: {fileID: 5509209707884063156, guid: 9d6d4eb4fdf66b2489af15ea94f4df04, type: 3}
 --- !u!4 &656501057 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8462958517288005711, guid: b258c45e6f2d3fc46bd23be469bf005c, type: 3}
@@ -39454,12 +39468,100 @@ PrefabInstance:
       value: Defeat them!
       objectReference: {fileID: 0}
     - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
       propertyPath: onStartDialogue.m_PersistentCalls.m_Calls.Array.size
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[3].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 652924444}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 1711267321}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 1212575094}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[3].m_Target
+      value: 
+      objectReference: {fileID: 1244092677}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[2].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[3].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SpawnPirates
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: SpawnPirates
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: SpawnPirates
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[3].m_MethodName
+      value: SpawnPirates
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
       propertyPath: onStartDialogue.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: BanditSpawn, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: BanditSpawn, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
+      value: BanditSpawn, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[3].m_TargetAssemblyTypeName
+      value: BanditSpawn, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8496759926558991790, guid: bbd42094e49010b4791a92c0773de081, type: 3}
+      propertyPath: onEndDialogue.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 3554841065463850224, guid: bbd42094e49010b4791a92c0773de081, type: 3}
@@ -44680,6 +44782,51 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2256499731112335595, guid: ff2282751a395394fa667b49109932af, type: 3}
   m_PrefabInstance: {fileID: 1212172757}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1212575093
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1212575095}
+  - component: {fileID: 1212575094}
+  m_Layer: 0
+  m_Name: PirateSpawner (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1212575094
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1212575093}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b2bbfbc98934bb4da74a7f7a50cfe26, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BanditSpawn
+  piratePrefab: {fileID: 5509209707884063156, guid: 9d6d4eb4fdf66b2489af15ea94f4df04, type: 3}
+--- !u!4 &1212575095
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1212575093}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 326.04, y: 42.66, z: 265.77}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1212600483
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -46160,6 +46307,51 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8937452258902163868, guid: a2a962124ad6e6d4c93d22f4ad44ef9a, type: 3}
   m_PrefabInstance: {fileID: 1243746027}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1244092676
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1244092678}
+  - component: {fileID: 1244092677}
+  m_Layer: 0
+  m_Name: PirateSpawner (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1244092677
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1244092676}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b2bbfbc98934bb4da74a7f7a50cfe26, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BanditSpawn
+  piratePrefab: {fileID: 5509209707884063156, guid: 9d6d4eb4fdf66b2489af15ea94f4df04, type: 3}
+--- !u!4 &1244092678
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1244092676}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 323.68, y: 42.66, z: 278.73}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1244544611
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -65410,6 +65602,51 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8937452258902163868, guid: a2a962124ad6e6d4c93d22f4ad44ef9a, type: 3}
   m_PrefabInstance: {fileID: 1838461718}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1711267320
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1711267322}
+  - component: {fileID: 1711267321}
+  m_Layer: 0
+  m_Name: PirateSpawner (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1711267321
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711267320}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b2bbfbc98934bb4da74a7f7a50cfe26, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BanditSpawn
+  piratePrefab: {fileID: 5509209707884063156, guid: 9d6d4eb4fdf66b2489af15ea94f4df04, type: 3}
+--- !u!4 &1711267322
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711267320}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 333.82, y: 42.66, z: 284.87}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1712663227
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -80919,7 +81156,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 832357928658823181, guid: cc96a8d5f53fb1b4daf0224aa6ce8a1e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 39.59
+      value: 39.48
       objectReference: {fileID: 0}
     - target: {fileID: 832357928658823181, guid: cc96a8d5f53fb1b4daf0224aa6ce8a1e, type: 3}
       propertyPath: m_LocalPosition.z
@@ -81228,3 +81465,6 @@ SceneRoots:
   - {fileID: 398291293}
   - {fileID: 1057313405}
   - {fileID: 652924443}
+  - {fileID: 1711267322}
+  - {fileID: 1212575095}
+  - {fileID: 1244092678}
